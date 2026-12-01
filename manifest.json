@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "淘宝历史发票自动续页助手",
+  "version": "1.2",
+  "description": "记录申请发票的订单位置，重载后自动向后翻页定位历史订单",
+  "content_scripts": [
+    {
+      "matches": ["https://i.taobao.com/my_itaobao/invoice*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
